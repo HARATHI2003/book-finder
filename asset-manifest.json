@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/book-finder/static/css/main.ee58a42a.css",
+    "main.js": "/book-finder/static/js/main.6ca19312.js",
+    "static/js/453.d76c0280.chunk.js": "/book-finder/static/js/453.d76c0280.chunk.js",
+    "index.html": "/book-finder/index.html",
+    "main.ee58a42a.css.map": "/book-finder/static/css/main.ee58a42a.css.map",
+    "main.6ca19312.js.map": "/book-finder/static/js/main.6ca19312.js.map",
+    "453.d76c0280.chunk.js.map": "/book-finder/static/js/453.d76c0280.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ee58a42a.css",
+    "static/js/main.6ca19312.js"
+  ]
+}
